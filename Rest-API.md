@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to develop an application to perform CRUD operations on Customers Data and create an API using nodejs to store the data in MongoDB.
+The purpose of this assignment is to develop an application which displays and stores customers data and to create an API using nodejs to perform CRUD operations on Customers Data and store the data in MongoDB
 
 ### Languages Used:
 
@@ -30,7 +30,7 @@ MongoDB
 
 ### Introduction:
 
-The APP will list all the customers data and will allow to create, read, update and delete customer's data stored in MongoDB. 
+The application will list all the customers data and will allow to create, read, update and delete customer's data stored in MongoDB. 
 
 ### Design/Implementation:
 
@@ -41,7 +41,7 @@ In order to create a Angular project we have followed below steps:
 2. Navigate to project directory: **cd customerAppUI**
 3. Installed tsLint using command: **npm install tslint typescript**
 4. Installed Express : **npm install express --save**.
-5. Installed Express : **npm install mongoose --save**.
+5. Installed mongoose for mongoDB : **npm install mongoose --save**.
 6. Installed Bootstrap using command: **npm install bootstrap**
 7. Added customers, customer-create, customer-update and customer-delete components in project using command: **ng generate component customers** , **ng generate component customer-create** , **ng generate component customer-update**, **ng generate component customer-delete**
 8. Added customerModel.js file in models folder to define schema of Database
@@ -55,24 +55,54 @@ The application has four main components
 
 **1. List Customers**:
 
-This is the default page of the application. The page will display the list of all the customers added so far. Customers details are displayed in a grid. At the top user will have a button to add new customer. Each row will display basic information of each customer along with edit and delete button to update or delete customer's data. 
+This is the default page of the application. The page will display the list of all the customers added so far. Customers details are displayed in a grid. At the top of the page user will have a button to add new customer. Each row in grid will display basic information of each customer along with edit and delete button to update or delete customer's data. 
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_list.png)
 
 **2. Add Customer**: 
 
-From the landing page once user clicks on 'Add customer' button, this page will open up. The page contains a form for the user to fill the customer's information (unique ID, First Name, Last Name, Email, Address, Phone number). Once user fills all the information and click on Add customer button, customer's data will be stored in mongoDB and user will be redirected to home page which will list all the customers along with the newly created customer.
+From the landing page once user clicks on 'Add customer' button, this page will open up. The page contains a form for the user to fill the customer's information (First Name, Last Name, Email, Address, Phone number). Once user fills all the information and click on Add customer button, customer's data will be stored in mongoDB and user will be redirected to home page which will list all the customers along with the newly created customer.
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-create.png)
 
 **3. Edit Customer**:
 
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-edit.png)
 
 **4. Delete Customer**:
 
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-delete.png)
 
 Below is the screenshot of HTML and CSS code:
 
 TypeScript Code:
+Customer List
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_html.png)
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
+
+Create Customer
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_html.png)
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_ts.png)
+
+Update Customer
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_html%20.png)
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_ts.png)
+
+Delete Customer
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
 
 Service:
 
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service1.png)
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service.png)
 
 **Validation:**
 
