@@ -137,11 +137,13 @@ This file contains logic to update the existing customer data and store the same
 
 2. Added DB configs and server configuration in project.
 
-3. Implemented Update and delete functionality
+3. Implemented Update and delete functionality.
 
-4.Added UI for customer details grid
+4.Added UI for customer details grid.
 
-5. Documentation.
+5. Documentation. 
+
+
 
 **Neha Navgale - 19**
 
