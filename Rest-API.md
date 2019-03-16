@@ -85,28 +85,43 @@ From the landing page once user clicks on 'Add customer' button, this page will 
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_html.png)
 
-TypeScript Code:
-Customer List
+**Code:**
 
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
-
-Create Customer
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_ts.png)
-
-Update Customer
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_ts.png)
-
-Delete Customer
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
-
-Service:
+**Customer Service:**
+We have implemented service for accessing Rest API.
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service1.png)
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service.png)
+
+**DBConfig:**
+
+Configured Express in the file and created server on port 4000. Added connection string of DB in the file.
+
+
+
+**Customer Model:**
+
+In this file we have created model for mongoDB collection for customers
+
+**Customer Route:**
+
+In this file we have added routes for accessing customer data via REST API.
+
+**Customer List and Delete**
+
+This file contains the logic to display all the customers and delete any customer from DB.
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
+
+**Create Customer**
+
+This file has logic to create new customer and store it in DB
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_ts.png)
+
+**Update Customer**
+
+This file contains logic to update the existing customer data and store the same in DB.
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_ts.png)
 
 **Contribution**
 
