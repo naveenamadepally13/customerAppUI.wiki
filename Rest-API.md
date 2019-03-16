@@ -49,6 +49,10 @@ In order to create a Angular project we have followed below steps:
 10.Created dbConfig.js file and added mongoDb connection string and created server
 12 In order to make server run from dbConfig.js, opened package.json file and replaced start value to **ng build && node dbConfig.js**
 
+MongoDB:
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/db.png)
+
 **UI Design:**
 
 The application has four main components
@@ -104,8 +108,27 @@ Service:
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service.png)
 
-**Validation:**
+**Contribution**
 
-**Issues:**
+**Naveena Madepally -17**
+
+1. Setup the project repository.
+
+2. Added DB configs and server configuration in project.
+
+3. Implemented Update and delete functionality
+
+4. Documentation.
+
+**Neha Navgale - 19**
+
+1. Setup the APP and basic installations.
+
+2. Created mongoDB cluster and added schema and routing in project.
+
+3. Implemented add and list functionality
+
+4. Documentation
 
 **Conclusion:**
+While working on this assignment we learned about creating REST API using Node and perform CRUD operation from angular application.
