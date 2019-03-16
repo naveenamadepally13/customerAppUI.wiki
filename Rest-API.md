@@ -75,11 +75,15 @@ From the landing page once user clicks on 'Add customer' button, this page will 
 
 **3. Edit Customer**:
 
+From landing page if user clicks on edit button in any row, the update page will open up with update form pre populated with customer's data that user wants to update. On clicking on update customer button, customer's data will be stored in DB and user will be redirected to home page which will list all the customers data along with the updated data.
+ 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-edit.png)
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_html%20.png)
 
 **4. Delete Customer**:
+
+Home page provides option to delete a customer data from the grid. Each row has delete button. If any user clicks on delete button of any row, the row will be deleted permanently.
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-delete.png)
 
@@ -88,6 +92,7 @@ From the landing page once user clicks on 'Add customer' button, this page will 
 **Code:**
 
 **Customer Service:**
+
 We have implemented service for accessing Rest API.
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/service1.png)
@@ -97,16 +102,17 @@ We have implemented service for accessing Rest API.
 **DBConfig:**
 
 Configured Express in the file and created server on port 4000. Added connection string of DB in the file.
-
-
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/dbconfig.png)
 
 **Customer Model:**
 
 In this file we have created model for mongoDB collection for customers
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/dbschema.png)
 
 **Customer Route:**
 
 In this file we have added routes for accessing customer data via REST API.
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_route.png)
 
 **Customer List and Delete**
 
