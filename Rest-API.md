@@ -139,7 +139,9 @@ This file contains logic to update the existing customer data and store the same
 
 3. Implemented Update and delete functionality
 
-4. Documentation.
+4.Added UI for customer details grid
+
+5. Documentation.
 
 **Neha Navgale - 19**
 
