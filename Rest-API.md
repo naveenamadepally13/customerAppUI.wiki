@@ -63,38 +63,38 @@ This is the default page of the application. The page will display the list of a
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_list.png)
 
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_html.png)
+
 **2. Add Customer**: 
 
 From the landing page once user clicks on 'Add customer' button, this page will open up. The page contains a form for the user to fill the customer's information (First Name, Last Name, Email, Address, Phone number). Once user fills all the information and click on Add customer button, customer's data will be stored in mongoDB and user will be redirected to home page which will list all the customers along with the newly created customer.
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-create.png)
 
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_html.png)
+
 **3. Edit Customer**:
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-edit.png)
+
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_html%20.png)
 
 **4. Delete Customer**:
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer-delete.png)
 
-Below is the screenshot of HTML and CSS code:
+![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_html.png)
 
 TypeScript Code:
 Customer List
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_html.png)
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/customer_ts.png)
 
 Create Customer
 
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_html.png)
-
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/create_ts.png)
 
 Update Customer
-
-![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_html%20.png)
 
 ![](https://github.com/naveenamadepally13/customerAppUI/blob/master/Screenshots/update_ts.png)
 
