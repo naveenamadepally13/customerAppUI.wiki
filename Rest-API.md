@@ -151,7 +151,9 @@ This file contains logic to update the existing customer data and store the same
 
 3. Implemented add and list functionality
 
-4. Documentation
+4. Added UI for customer add form.
+
+5. Documentation
 
 **Conclusion:**
 While working on this assignment we learned about creating REST API using Node and perform CRUD operation from angular application.
