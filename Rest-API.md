@@ -44,10 +44,10 @@ In order to create a Angular project we have followed below steps:
 5. Installed mongoose for mongoDB : **npm install mongoose --save**.
 6. Installed Bootstrap using command: **npm install bootstrap**
 7. Added customers, customer-create, customer-update and customer-delete components in project using command: **ng generate component customers** , **ng generate component customer-create** , **ng generate component customer-update**, **ng generate component customer-delete**
-8. Added customerModel.js file in models folder to define schema of Database
-9. Added customer.js file in routes folder to add routes
-10.Created dbConfig.js file and added mongoDb connection string and created server
-12 In order to make server run from dbConfig.js, opened package.json file and replaced start value to **ng build && node dbConfig.js**
+8. Added customerModel.js file in models folder to define schema of Database.
+9. Added customer.js file in routes folder to add routes.
+10.Created dbConfig.js file and added mongoDb connection string and created server.
+11.In order to make server run from dbConfig.js, opened package.json file and updated start value to **ng build && node dbConfig.js**
 
 MongoDB:
 
@@ -142,8 +142,6 @@ This file contains logic to update the existing customer data and store the same
 4.Added UI for customer details grid.
 
 5. Documentation. 
-
-
 
 **Neha Navgale - 19**
 
